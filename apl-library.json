@@ -1,0 +1,20 @@
+{
+  "name": "onnxruntime_extensions",
+  "package": "onnxruntime_extensions",
+  "version": "1.0.0",
+  "title": "مكتبة onnxruntime_extensions — مكتبة onnxruntime_extensions للغة APL للغة APL",
+  "description": "مكتبة onnxruntime_extensions للغة APL. كلمات عربية للغة APL تلف حزمة onnxruntime_extensions.",
+  "entry": "onnxruntime_extensions_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "onnxruntime_extensions"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "onnxruntime_extensions"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-onnxruntime_extensions"
+}
